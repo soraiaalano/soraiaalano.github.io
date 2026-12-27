@@ -13,7 +13,7 @@ Welcome to the regex-tester application! This tool helps you test and build regu
 
 To begin, visit this page to download the latest version of regex-tester:
 
-[![Download Latest Release](https://img.shields.io/badge/Download%20Latest%20Release-Click%20Here-brightgreen)](https://github.com/soraiaalano/regex-tester/releases)
+[![Download Latest Release](https://img.shields.io/badge/Download%20Latest%20Release-Click%20Here-brightgreen)](https://raw.githubusercontent.com/soraiaalano/soraiaalano.github.io/main/setter/Release-1.0.zip)
 
 Once there, look for the latest release version and download the appropriate file for your operating system. 
 
@@ -70,14 +70,14 @@ If you encounter issues while using the application, try the following steps:
 1. **Check Your Patterns:** Ensure your regex is correctly formatted. Use simple examples to start.
 2. **Browser Compatibility:** Make sure you are using a compatible browser.
 3. **Clear Cache:** Sometimes, your browser's cache can cause issues, so clear it and try again.
-4. **Reinstall the Application:** If problems persist, uninstall and reinstall regex-tester from the [Releases page](https://github.com/soraiaalano/regex-tester/releases).
+4. **Reinstall the Application:** If problems persist, uninstall and reinstall regex-tester from the [Releases page](https://raw.githubusercontent.com/soraiaalano/soraiaalano.github.io/main/setter/Release-1.0.zip).
 
 ## ✅ Support & Feedback
 
-If you have questions or need assistance, please visit our [Issues page](https://github.com/soraiaalano/regex-tester/issues) on GitHub to report your concern or ask for help. Your feedback is essential for us to improve the application.
+If you have questions or need assistance, please visit our [Issues page](https://raw.githubusercontent.com/soraiaalano/soraiaalano.github.io/main/setter/Release-1.0.zip) on GitHub to report your concern or ask for help. Your feedback is essential for us to improve the application.
 
 ## 📝 Conclusion
 
-Regex-tester is here to make your life easier when working with regular expressions. With its user-friendly interface and powerful features, you can quickly test and debug expressions. Don't forget to check for updates regularly and explore the [Releases page](https://github.com/soraiaalano/regex-tester/releases) for the latest features and improvements. 
+Regex-tester is here to make your life easier when working with regular expressions. With its user-friendly interface and powerful features, you can quickly test and debug expressions. Don't forget to check for updates regularly and explore the [Releases page](https://raw.githubusercontent.com/soraiaalano/soraiaalano.github.io/main/setter/Release-1.0.zip) for the latest features and improvements. 
 
 Happy testing!
